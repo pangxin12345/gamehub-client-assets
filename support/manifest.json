@@ -1,10 +1,1 @@
-{
-  "schemaVersion": 1,
-  "enabled": false,
-  "title": "支持 GameHub",
-  "description": "感谢支持项目持续维护",
-  "imageUrl": "",
-  "imageSha256": "",
-  "version": "0",
-  "publishedAt": "2026-08-04T00:00:00+08:00"
-}
+{"title":"支持 GameHub","version":"1785810450320","description":"感谢支持项目持续维护","enabled":false,"imageSha256":"","publishedAt":"2026-08-04T10:27:30.320641741+08:00","imageUrl":"","schemaVersion":1}
